@@ -389,6 +389,7 @@ Research on communicating uncertainty in words or numbers, explaining uncertaint
 - [SAFER: Risk-Constrained Sample-then-Filter in Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html) — **ICLR 2026**.
 - [KnowGuard: Knowledge-Driven Abstention for Multi-Round Clinical Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8443219a991f068c34d9491ad68ffa94-Abstract-Conference.html) — **ICLR 2026**.
 - [Structured Uncertainty guided Clarification for LLM Agents](https://aclanthology.org/2026.findings-acl.2028/) — **Findings of ACL 2026**.
+- [Over-Searching in Search-Augmented Large Language Models](https://aclanthology.org/2026.eacl-long.361/) — **EACL 2026**.
 - [Rewarding Intellectual Humility Learning When Not To Answer In Large Language Models](https://arxiv.org/abs/2601.20126) — **arXiv preprint, 2026-01**.
 - [Answering the Unanswerable Is to Err Knowingly: Analyzing and Mitigating Abstention Failures in Large Reasoning Models](https://ojs.aaai.org/index.php/AAAI/article/view/40496) — **AAAI 2026**.
 - [Can Large Language Models Faithfully Express Their Intrinsic Uncertainty in Words?](https://aclanthology.org/2024.emnlp-main.443/) — **EMNLP 2024**.
