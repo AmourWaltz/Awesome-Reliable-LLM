@@ -236,6 +236,7 @@ Training approaches that improve factual responses through data construction, su
 
 Approaches that improve factual generation through retrieval, prompting, sampling, decoding, activation intervention, or verification and correction. Retrieval systems that also require training are included here for their generation-time use of external evidence.
 
+- [Mitigating Hallucinations in Large Language Models via Decoder Layer Skipping](https://doi.org/10.1109/ICASSP55912.2026.11464714) — **ICASSP 2026**.
 - [Leveraging Pretrained Knowledge at Inference Time: LoRA-Gated Contrastive Decoding for Multilingual Factual Language Generation in Adapted LLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/860e5b214c842eaedaa6b4026ee91aac-Abstract-Conference.html) — **ICLR 2026**.
 - [Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b6f6bfbd260fbf2f5acb0a1d6439ca0e-Abstract-Conference.html) — **ICLR 2026**.
 - [CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html) — **ICLR 2026**.
